@@ -94,7 +94,7 @@ def enregistrer(pages):
     FICHIER.write_text(json.dumps(pages, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def crawler(nombre=200):
+def crawler(nombre=100):
     """
     Visite d'abord les départs, puis toujours la page la plus citée par les pages visitées.
 
