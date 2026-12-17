@@ -1,0 +1,6 @@
+.vscode/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+*-template.ipynb
+__pycache__
